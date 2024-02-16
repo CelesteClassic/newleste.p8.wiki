@@ -9,4 +9,4 @@ If you would like to assist with Leveling or Level Write-ups, A useful utility i
 If you want to keep track of development, join the discord, linked above, or "Watch"/Follow this repo.
 If you intend to assist development, Before you work on anything make sure to join the discord and ask about what needs work. When you are ready to work on something, don't forget to ask for contribute permissions and create your own branch to work off of. 
 
-If you would like to see whats being worked on and what needs work, dont be afraid to ask, and check out the issues or the [To-Do list](https://docs.google.com/spreadsheets/d/1z7RCmGUmP8TGbfi5XJWio7TTJ4il9PwIJaaA_k9O60I/edit?usp=sharing)
+If you would like to see whats being worked on and what needs work, don't be afraid to ask, and check out the issues or the [To-Do list](https://docs.google.com/spreadsheets/d/1z7RCmGUmP8TGbfi5XJWio7TTJ4il9PwIJaaA_k9O60I/edit?usp=sharing)
