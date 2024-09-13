@@ -26,7 +26,7 @@ There are a few specifics to mapping using newleste.p8's Reflection cart:
 
 ### In-Depth mapping guide (With screenshots)
 
-https://
+[Working with newlestehorn](https://github.com/CelesteClassic/newleste.p8/wiki/Working-with-newlestehorn)
 
 ### In-Depth mapping guide, Badeline bossfight rooms (With screenshots)
 
