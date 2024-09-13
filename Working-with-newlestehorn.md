@@ -11,14 +11,14 @@ love .
 ```
 
 You will get the following screen:
-![newlestehorn open image](https://imgur.com/a/yxZwwQ2)
+![](https://imgur.com/a/yxZwwQ2)
 
 # Working on a chapter
 
 To work on a chapter, you need to have a local copy of the newleste.p8 repo. The best way is to make your own fork of the repo and clone it on your machine.
 
 Then press Ctrl+O (o not zero) in newlestehorn to open up a dialog box where you can select which file to choose. like below:
-![opening a file in newlestehorn](https://imgur.com/a/V4Crj8K)
+![](https://imgur.com/a/V4Crj8K)
 Select a file and click on open. The cart for the chapter will be opened up in newlestehorn editor.
 
 You can now start working on the chapter you selected. After your work is done, press Ctrl+S to save it in the cart file only.
