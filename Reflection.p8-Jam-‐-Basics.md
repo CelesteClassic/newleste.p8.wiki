@@ -30,4 +30,4 @@ There are a few specifics to mapping using newleste.p8's Reflection cart:
 
 ### In-Depth mapping guide, Badeline bossfight rooms (With screenshots)
 
-https://
+[Mapping Guide - Reflection - Badeline Boss](https://github.com/CelesteClassic/newleste.p8/wiki/Mapping-Guide-%E2%80%90-Reflection-%E2%80%90-Badeline-Boss)
