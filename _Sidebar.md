@@ -14,4 +14,4 @@
 
 [Reflection Jam - Mapping - Tiling Guide](https://github.com/CelesteClassic/newleste.p8/wiki/Tiling-Guide-%E2%80%90-Reflection)
 
-[Reflection Jam - Mapping - Baedline Boss](https://github.com/CelesteClassic/newleste.p8/wiki/Mapping-Guide-%E2%80%90-Reflection-%E2%80%90-Badeline-Boss)
+[Reflection Jam - Mapping - Badeline Boss](https://github.com/CelesteClassic/newleste.p8/wiki/Mapping-Guide-%E2%80%90-Reflection-%E2%80%90-Badeline-Boss)
