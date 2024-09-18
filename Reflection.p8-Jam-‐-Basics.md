@@ -6,7 +6,7 @@
 
 ### The editor.
 
-You will need to use [Newlestehorn](https://github.com/avi-0/newlestehorn) to create maps for the jam. You can read a tutorial for the editor [Here](https://). 
+You will need to use [Newlestehorn](https://github.com/avi-0/newlestehorn) to create maps for the jam. You can read a tutorial for the editor [Here](https://github.com/CelesteClassic/newleste.p8/wiki/Working-with-newlestehorn). 
 
 Download the editor from the Newlestehorn github, linked above. Key shortcuts are shown there as well.
 
@@ -26,7 +26,7 @@ There are a few specifics to mapping using newleste.p8's Reflection cart:
 
 ### In-Depth mapping guide (With screenshots)
 
-[Working with newlestehorn](https://github.com/CelesteClassic/newleste.p8/wiki/Working-with-newlestehorn)
+[Tiling Guide - Reflection](https://github.com/CelesteClassic/newleste.p8/wiki/Tiling-Guide-%E2%80%90-Reflection)
 
 ### In-Depth mapping guide, Badeline bossfight rooms (With screenshots)
 
