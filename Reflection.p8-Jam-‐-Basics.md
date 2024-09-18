@@ -1,6 +1,6 @@
 # Reflection Level Jam How-To's
 
-### Make sure to check the jam page on the [To-do List](https://docs.google.com/spreadsheets/d/1z7RCmGUmP8TGbfi5XJWio7TTJ4il9PwIJaaA_k9O60I/edit?usp=sharing) to make sure you aren't making a level that someone else already made!
+Make sure to check the jam page on the [To-do List](https://docs.google.com/spreadsheets/d/1z7RCmGUmP8TGbfi5XJWio7TTJ4il9PwIJaaA_k9O60I/edit?usp=sharing) to make sure you aren't making a level that someone else already made!
 
 ## The basics
 
