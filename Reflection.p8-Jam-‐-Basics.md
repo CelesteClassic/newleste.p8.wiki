@@ -6,7 +6,7 @@ Make sure to check the jam page on the [To-do List](https://docs.google.com/spre
 
 ### The editor.
 
-You will need to use [Newlestehorn](https://github.com/avi-0/newlestehorn) to create maps for the jam. You can read a tutorial for the editor [Here](https://github.com/CelesteClassic/newleste.p8/wiki/Working-with-newlestehorn). 
+You will need to use [Newlestehorn](https://github.com/gonengazit/newlestehorn) to create maps for the jam. You can read a tutorial for the editor [Here](https://github.com/CelesteClassic/newleste.p8/wiki/Working-with-newlestehorn). 
 
 Download the editor from the Newlestehorn github, linked above. Key shortcuts are shown there as well.
 
