@@ -49,7 +49,7 @@ Circular sections make use of a lot of corner and edge pieces, to make for a rou
 
 ![image](https://github.com/user-attachments/assets/e47374cc-4c67-45a6-a058-ef626db6724c)
 
-###Background Objects
+### Background Objects
 
 Background objects, aren't actually objects. They are still normal map tiles that you can place using PICO-8's map. You will **NOT** be able to place them using newlestehorn, as they do not display their sprites in the editor. 
 
